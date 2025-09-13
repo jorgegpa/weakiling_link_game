@@ -1,0 +1,1067 @@
+[
+  {
+    "question": "¿Quién es el autor de 'Pedro Páramo'?",
+    "options": ["Carlos Fuentes", "Juan Rulfo", "Octavio Paz", "Gabriel García Márquez"],
+    "answer": "Juan Rulfo"
+  },
+  {
+    "question": "¿En qué año se consumó la Independencia de México?",
+    "options": ["1810", "1821", "1824", "1910"],
+    "answer": "1821"
+  },
+  {
+    "question": "¿Cuál es el volcán más alto de México?",
+    "options": ["Popocatépetl", "Iztaccíhuatl", "Pico de Orizaba", "Nevado de Toluca"],
+    "answer": "Pico de Orizaba"
+  },
+  {
+    "question": "La UNAM fue fundada en 1910, pero ¿cuál es su universidad predecesora, fundada en el siglo XVI?",
+    "options": ["El Colegio de México", "Real y Pontificia Universidad de México", "Universidad Iberoamericana", "Tecnológico de Monterrey"],
+    "answer": "Real y Pontificia Universidad de México"
+  },
+  {
+    "question": "¿Qué civilización prehispánica construyó la ciudad de Teotihuacán?",
+    "options": ["Mexica (Azteca)", "Maya", "Olmeca", "Cultura Teotihuacana"],
+    "answer": "Cultura Teotihuacana"
+  },
+  {
+    "question": "¿Qué significa la sigla 'ADN'?",
+    "options": ["Ácido Desoxigenado Nuclear", "Adenosín de Nitrógeno", "Ácido Desoxirribonucleico", "Arma de Destrucción Nuclear"],
+    "answer": "Ácido Desoxirribonucleico"
+  },
+  {
+    "question": "La 'Ley de la Gravitación Universal' fue formulada por:",
+    "options": ["Galileo Galilei", "Albert Einstein", "Isaac Newton", "Johannes Kepler"],
+    "answer": "Isaac Newton"
+  },
+  {
+    "question": "¿Cuál de estos muralistas NO es parte de 'los tres grandes' del muralismo mexicano?",
+    "options": ["Diego Rivera", "David Alfaro Siqueiros", "José Clemente Orozco", "Rufino Tamayo"],
+    "answer": "Rufino Tamayo"
+  },
+  {
+    "question": "¿En qué estado de México se encuentra la zona arqueológica de Chichén Itzá?",
+    "options": ["Quintana Roo", "Campeche", "Yucatán", "Chiapas"],
+    "answer": "Yucatán"
+  },
+  {
+    "question": "El Tratado de Guadalupe Hidalgo, que cedió vastos territorios a EE.UU., puso fin a la guerra entre ambos países en:",
+    "options": ["1836", "1848", "1857", "1867"],
+    "answer": "1848"
+  },
+  {
+    "question": "¿Qué escritor mexicano ganó el Premio Nobel de Literatura en 1990?",
+    "options": ["Carlos Fuentes", "Elena Poniatowska", "Octavio Paz", "Juan Villoro"],
+    "answer": "Octavio Paz"
+  },
+  {
+    "question": "¿Qué es la 'entropía' en termodinámica?",
+    "options": ["Una medida de la energía útil de un sistema", "Una medida del desorden molecular de un sistema", "La temperatura absoluta de un sistema", "La presión interna de un gas"],
+    "answer": "Una medida del desorden molecular de un sistema"
+  },
+  {
+    "question": "El principio de incertidumbre de Heisenberg es un concepto fundamental de la:",
+    "options": ["Teoría de la Relatividad", "Mecánica Clásica", "Mecánica Cuántica", "Termodinámica"],
+    "answer": "Mecánica Cuántica"
+  },
+  {
+    "question": "¿Quién fue el emperador mexica a la llegada de Hernán Cortés?",
+    "options": ["Cuauhtémoc", "Cuitláhuac", "Moctezuma II", "Nezahualcóyotl"],
+    "answer": "Moctezuma II"
+  },
+  {
+    "question": "¿Qué organelo es conocido como la 'central energética' de la célula por producir ATP?",
+    "options": ["Núcleo", "Ribosoma", "Aparato de Golgi", "Mitocondria"],
+    "answer": "Mitocondria"
+  },
+  {
+    "question": "La batalla del 5 de mayo de 1862 fue una victoria mexicana contra el ejército de:",
+    "options": ["España", "Estados Unidos", "El Imperio Austrohúngaro", "Francia"],
+    "answer": "Francia"
+  },
+  {
+    "question": "¿Quién es la pintora mexicana famosa por sus autorretratos y su compleja relación con Diego Rivera?",
+    "options": ["Leonora Carrington", "Remedios Varo", "Frida Kahlo", "María Izquierdo"],
+    "answer": "Frida Kahlo"
+  },
+  {
+    "question": "El 'Porfiriato' es el periodo histórico de México dominado por:",
+    "options": ["Benito Juárez", "Porfirio Díaz", "Lázaro Cárdenas", "Francisco I. Madero"],
+    "answer": "Porfirio Díaz"
+  },
+  {
+    "question": "¿Qué ingeniero mexicano fue pionero de la televisión a color a nivel mundial?",
+    "options": ["Guillermo González Camarena", "Mario Molina", "Luis Ernesto Miramontes", "Rodolfo Neri Vela"],
+    "answer": "Guillermo González Camarena"
+  },
+  {
+    "question": "El Castillo de Chapultepec, actual Museo Nacional de Historia, fue residencia del emperador:",
+    "options": ["Agustín de Iturbide", "Benito Juárez", "Maximiliano de Habsburgo", "Antonio López de Santa Anna"],
+    "answer": "Maximiliano de Habsburgo"
+  },
+  {
+    "question": "¿Qué es el 'PIB'?",
+    "options": ["Producto Interno Bruto", "Plan Institucional Básico", "Partido Independiente de Brasil", "Padrón de Impuestos de Bienes"],
+    "answer": "Producto Interno Bruto"
+  },
+  {
+    "question": "¿Qué río sirve como frontera natural entre México y Estados Unidos en gran parte de su recorrido?",
+    "options": ["Río Lerma", "Río Bravo", "Río Usumacinta", "Río Colorado"],
+    "answer": "Río Bravo"
+  },
+  {
+    "question": "En filosofía, ¿quién es el autor de la frase 'Pienso, luego existo'?",
+    "options": ["Platón", "Aristóteles", "Immanuel Kant", "René Descartes"],
+    "answer": "René Descartes"
+  },
+  {
+    "question": "¿Cuál es el nombre del primer astronauta de México?",
+    "options": ["José M. Hernández", "Rodolfo Neri Vela", "John D. Olivas", "Ellen Ochoa"],
+    "answer": "Rodolfo Neri Vela"
+  },
+  {
+    "question": "La Expropiación Petrolera de 1938 fue decretada por el presidente:",
+    "options": ["Plutarco Elías Calles", "Lázaro Cárdenas del Río", "Manuel Ávila Camacho", "Miguel Alemán Valdés"],
+    "answer": "Lázaro Cárdenas del Río"
+  },
+  {
+    "question": "¿Cuál es la unidad básica de la herencia genética?",
+    "options": ["El cromosoma", "La proteína", "El gen", "El ARN"],
+    "answer": "El gen"
+  },
+  {
+    "question": "La Guerra de los Pasteles fue un conflicto entre México y:",
+    "options": ["Francia", "España", "Inglaterra", "Estados Unidos"],
+    "answer": "Francia"
+  },
+  {
+    "question": "El número de Avogadro es una constante fundamental en:",
+    "options": ["Física nuclear", "Química", "Astronomía", "Biología molecular"],
+    "answer": "Química"
+  },
+  {
+    "question": "¿Qué tratado de libre comercio firmó México en 1992 junto a Canadá y Estados Unidos?",
+    "options": ["TLCAN", "MERCOSUR", "Pacto de Varsovia", "Tratado de la Unión Europea"],
+    "answer": "TLCAN"
+  },
+  {
+    "question": "La 'dialéctica' es un concepto central en el pensamiento de:",
+    "options": ["Nietzsche", "Hegel", "Locke", "Voltaire"],
+    "answer": "Hegel"
+  },
+  {
+    "question": "¿Qué presidente de México es conocido como el 'Benemérito de las Américas'?",
+    "options": ["Benito Juárez", "Guadalupe Victoria", "Francisco I. Madero", "Lázaro Cárdenas"],
+    "answer": "Benito Juárez"
+  },
+  {
+    "question": "¿Qué es la 'inflación' en economía?",
+    "options": ["El aumento del valor de una moneda", "El aumento generalizado y sostenido de los precios", "La disminución de la producción industrial", "El superávit en la balanza comercial"],
+    "answer": "El aumento generalizado y sostenido de los precios"
+  },
+  {
+    "question": "¿En qué ciudad mexicana se encuentra el 'Callejón del Beso'?",
+    "options": ["San Miguel de Allende", "Guanajuato", "Zacatecas", "Morelia"],
+    "answer": "Guanajuato"
+  },
+  {
+    "question": "¿Quién fue el último tlatoani de México-Tenochtitlan?",
+    "options": ["Moctezuma", "Cuitláhuac", "Cuauhtémoc", "Itzcóatl"],
+    "answer": "Cuauhtémoc"
+  },
+  {
+    "question": "La 'selección natural' es el mecanismo principal de la evolución propuesto por:",
+    "options": ["Gregor Mendel", "Charles Darwin", "Jean-Baptiste Lamarck", "Louis Pasteur"],
+    "answer": "Charles Darwin"
+  },
+  {
+    "question": "El 'Bosón de Higgs' es una partícula elemental asociada con:",
+    "options": ["La fuerza nuclear fuerte", "El campo gravitatorio", "El campo electromagnético", "El origen de la masa de las partículas"],
+    "answer": "El origen de la masa de las partículas"
+  },
+  {
+    "question": "¿Qué compositor mexicano es autor del 'Huapango'?",
+    "options": ["Silvestre Revueltas", "Carlos Chávez", "José Pablo Moncayo", "Manuel M. Ponce"],
+    "answer": "José Pablo Moncayo"
+  },
+  {
+    "question": "La 'Guerra Cristera' fue un conflicto armado en México de carácter...",
+    "options": ["Político-militar", "Económico-social", "Religioso", "Territorial"],
+    "answer": "Religioso"
+  },
+  {
+    "question": "¿Cuál es la velocidad de la luz en el vacío (aproximadamente)?",
+    "options": ["300,000 km/s", "150,000 km/s", "1,000,000 km/s", "30,000 km/s"],
+    "answer": "300,000 km/s"
+  },
+  {
+    "question": "¿Qué civilización mesoamericana es conocida por sus colosales cabezas de piedra?",
+    "options": ["Maya", "Zapoteca", "Olmeca", "Tolteca"],
+    "answer": "Olmeca"
+  },
+  {
+    "question": "El movimiento estudiantil de 1968 en México tuvo su clímax trágico en:",
+    "options": ["La Plaza de la Constitución", "La Plaza de las Tres Culturas en Tlatelolco", "El Palacio de Bellas Artes", "El campus de la UNAM"],
+    "answer": "La Plaza de las Tres Culturas en Tlatelolco"
+  },
+  {
+    "question": "¿Qué arquitecto mexicano, ganador del Pritzker, es famoso por su uso del color y la luz?",
+    "options": ["Pedro Ramírez Vázquez", "Teodoro González de León", "Luis Barragán", "Félix Candela"],
+    "answer": "Luis Barragán"
+  },
+  {
+    "question": "La 'oferta y la demanda' son conceptos fundamentales de la:",
+    "options": ["Sociología", "Microeconomía", "Psicología", "Ciencia Política"],
+    "answer": "Microeconomía"
+  },
+  {
+    "question": "¿En qué estado se encuentra la 'Barranca del Cobre'?",
+    "options": ["Sonora", "Sinaloa", "Chihuahua", "Durango"],
+    "answer": "Chihuahua"
+  },
+  {
+    "question": "¿Quién escribió la novela 'Como agua para chocolate'?",
+    "options": ["Elena Garro", "Laura Esquivel", "Ángeles Mastretta", "Cristina Rivera Garza"],
+    "answer": "Laura Esquivel"
+  },
+  {
+    "question": "La Revolución Mexicana, que buscaba derrocar a Porfirio Díaz, comenzó en el año:",
+    "options": ["1905", "1910", "1917", "1921"],
+    "answer": "1910"
+  },
+  {
+    "question": "¿Cuál es el metal más abundante en la corteza terrestre?",
+    "options": ["Hierro", "Aluminio", "Cobre", "Silicio"],
+    "answer": "Aluminio"
+  },
+  {
+    "question": "El concepto del 'inconsciente colectivo' fue acuñado por el psicólogo:",
+    "options": ["Sigmund Freud", "Carl Jung", "B. F. Skinner", "Jean Piaget"],
+    "answer": "Carl Jung"
+  },
+  {
+    "question": "¿Qué premio Nobel mexicano descubrió el efecto de los gases CFC en la capa de ozono?",
+    "options": ["Octavio Paz", "Mario Molina", "Alfonso García Robles", "Rodolfo Neri Vela"],
+    "answer": "Mario Molina"
+  },
+  {
+    "question": "La 'Noche Triste' se refiere a una importante derrota sufrida en Tenochtitlan por:",
+    "options": ["El ejército mexica contra los tlaxcaltecas", "El ejército francés en Puebla", "Hernán Cortés y sus huestes", "El ejército cristero"],
+    "answer": "Hernán Cortés y sus huestes"
+  },
+  {
+    "question": "¿Qué es un 'isótopo'?",
+    "options": ["Un átomo con el mismo número de protones pero diferente número de neutrones", "Un átomo con carga eléctrica", "Una molécula con la misma fórmula pero diferente estructura", "Un compuesto que no contiene carbono"],
+    "answer": "Un átomo con el mismo número de protones pero diferente número de neutrones"
+  },
+  {
+    "question": "¿Quién fue el principal líder del Ejército Zapatista de Liberación Nacional (EZLN) que se levantó en armas en 1994?",
+    "options": ["Comandanta Ramona", "Subcomandante Marcos", "General Emiliano Zapata", "Lucio Cabañas"],
+    "answer": "Subcomandante Marcos"
+  },
+  {
+    "question": "En computación, ¿qué significa 'HTML'?",
+    "options": ["Hyper-Text Markup Language", "High-Tech Media Link", "Hyper-Transfer Mode Login", "Home Tool Management Logic"],
+    "answer": "Hyper-Text Markup Language"
+  },
+  {
+    "question": "La 'mitosis' es el proceso de división celular que resulta en:",
+    "options": ["Cuatro células hijas con la mitad de cromosomas", "Dos células hijas genéticamente idénticas", "La formación de gametos", "La muerte celular programada"],
+    "answer": "Dos células hijas genéticamente idénticas"
+  },
+  {
+    "question": "¿Cuál de estas zonas arqueológicas mayas se encuentra en el estado de Chiapas?",
+    "options": ["Tulum", "Monte Albán", "El Tajín", "Palenque"],
+    "answer": "Palenque"
+  },
+  {
+    "question": "El 'existencialismo' es una corriente filosófica asociada con pensadores como:",
+    "options": ["Platón y Aristóteles", "Locke y Hume", "Sartre y Camus", "Kant y Hegel"],
+    "answer": "Sartre y Camus"
+  },
+  {
+    "question": "La Constitución que rige actualmente a México fue promulgada en la ciudad de Querétaro en:",
+    "options": ["1824", "1857", "1910", "1917"],
+    "answer": "1917"
+  },
+  {
+    "question": "La 'penicilina', uno de los primeros y más importantes antibióticos, fue descubierta por:",
+    "options": ["Louis Pasteur", "Robert Koch", "Alexander Fleming", "Marie Curie"],
+    "answer": "Alexander Fleming"
+  },
+  {
+    "question": "¿Quién fue el caudillo de la Revolución Mexicana conocido como el 'Centauro del Norte'?",
+    "options": ["Emiliano Zapata", "Francisco Villa", "Venustiano Carranza", "Álvaro Obregón"],
+    "answer": "Francisco Villa"
+  },
+  {
+    "question": "¿Qué es un 'agujero negro' en astrofísica?",
+    "options": ["Una estrella sin luz", "Una región del espacio-tiempo con una gravedad tan fuerte que nada puede escapar", "Un planeta compuesto de materia oscura", "Una galaxia en formación"],
+    "answer": "Una región del espacio-tiempo con una gravedad tan fuerte que nada puede escapar"
+  },
+  {
+    "question": "La 'Guelaguetza' es una célebre festividad cultural que se celebra anualmente en el estado de:",
+    "options": ["Michoacán", "Veracruz", "Guerrero", "Oaxaca"],
+    "answer": "Oaxaca"
+  },
+  {
+    "question": "En derecho, ¿qué significa el principio de 'presunción de inocencia'?",
+    "options": ["Que un acusado debe probar su inocencia", "Que toda persona es considerada inocente hasta que se demuestre lo contrario", "Que los inocentes no pueden ser juzgados", "Que un crimen debe ser probado por la víctima"],
+    "answer": "Que toda persona es considerada inocente hasta que se demuestre lo contrario"
+  },
+  {
+    "question": "¿Qué personaje histórico mexicano dijo la famosa frase 'Sufragio Efectivo, No Reelección'?",
+    "options": ["Porfirio Díaz", "Francisco I. Madero", "Benito Juárez", "Emiliano Zapata"],
+    "answer": "Francisco I. Madero"
+  },
+  {
+    "question": "El 'Popol Vuh' es el libro sagrado que narra la cosmogonía de la antigua civilización:",
+    "options": ["Mexica (Azteca)", "Maya-Quiché", "Inca", "Tolteca"],
+    "answer": "Maya-Quiché"
+  },
+  {
+    "question": "La 'homeostasis' es la capacidad de un organismo para:",
+    "options": ["Reproducirse asexualmente", "Mantener un ambiente interno estable y constante", "Adaptarse a nuevos ecosistemas", "Evolucionar rápidamente"],
+    "answer": "Mantener un ambiente interno estable y constante"
+  },
+  {
+    "question": "¿En qué estado de México se encuentra el puerto de Acapulco?",
+    "options": ["Jalisco", "Michoacán", "Guerrero", "Oaxaca"],
+    "answer": "Guerrero"
+  },
+  {
+    "question": "El 'Número Áureo' o divina proporción es un número irracional aproximadamente igual a:",
+    "options": ["3.1416 (Pi)", "2.7182 (e)", "1.6180 (Phi)", "1.4142 (raíz de 2)"],
+    "answer": "1.6180 (Phi)"
+  },
+  {
+    "question": "¿Qué significa la sigla 'IVA' en el sistema tributario mexicano?",
+    "options": ["Impuesto Vehicular Anual", "Impuesto al Valor Agregado", "Índice de Venta Autorizado", "Inversión Variable Anual"],
+    "answer": "Impuesto al Valor Agregado"
+  },
+  {
+    "question": "La 'Decena Trágica' fue un golpe de estado que culminó con el asesinato del presidente:",
+    "options": ["Porfirio Díaz", "Francisco I. Madero", "Venustiano Carranza", "Álvaro Obregón"],
+    "answer": "Francisco I. Madero"
+  },
+  {
+    "question": "¿Qué es la 'ósmosis'?",
+    "options": ["El paso de un soluto a través de una membrana", "El paso de un disolvente a través de una membrana semipermeable", "La mezcla homogénea de dos sustancias", "La separación de líquidos por calor"],
+    "answer": "El paso de un disolvente a través de una membrana semipermeable"
+  },
+  {
+    "question": "¿Cuál es la función principal del 'cerebelo' en el sistema nervioso?",
+    "options": ["Controlar el pensamiento y el lenguaje", "Regular las emociones", "Coordinar el movimiento, la postura y el equilibrio", "Controlar la respiración y el ritmo cardíaco"],
+    "answer": "Coordinar el movimiento, la postura y el equilibrio"
+  },
+  {
+    "question": "El Plan de Iguala, que sentó las bases para la independencia, estableció las 'Tres Garantías': Religión, Independencia y...",
+    "options": ["Justicia", "Unión", "Libertad", "Igualdad"],
+    "answer": "Unión"
+  },
+  {
+    "question": "¿Qué cineasta mexicano ha ganado el Oscar a Mejor Director por 'Roma' y 'Gravity'?",
+    "options": ["Alfonso Cuarón", "Guillermo del Toro", "Alejandro González Iñárritu", "Carlos Reygadas"],
+    "answer": "Alfonso Cuarón"
+  },
+  {
+    "question": "La 'capa de ozono' en la estratosfera es crucial porque absorbe la mayor parte de la radiación...",
+    "options": ["Infrarroja", "Ultravioleta (UV)", "Gamma", "De microondas"],
+    "answer": "Ultravioleta (UV)"
+  },
+  {
+    "question": "La creación de la Secretaría de Educación Pública (SEP) fue impulsada por:",
+    "options": ["Justo Sierra", "Jaime Torres Bodet", "José Vasconcelos", "Gabino Barreda"],
+    "answer": "José Vasconcelos"
+  },
+  {
+    "question": "¿Qué civilización se desarrolló en la zona arqueológica de Monte Albán, en Oaxaca?",
+    "options": ["Mixteca", "Zapoteca", "Olmeca", "Totonaca"],
+    "answer": "Zapoteca"
+  },
+  {
+    "question": "Un pH menor a 7 es considerado:",
+    "options": ["Ácido", "Alcalino (o básico)", "Neutro", "Reactivo"],
+    "answer": "Ácido"
+  },
+  {
+    "question": "El Plan de Ayala, que demandaba la restitución de tierras, fue proclamado por:",
+    "options": ["Francisco I. Madero", "Pancho Villa", "Venustiano Carranza", "Emiliano Zapata"],
+    "answer": "Emiliano Zapata"
+  },
+  {
+    "question": "En qué estado se originó el movimiento zapatista liderado por Emiliano Zapata?",
+    "options": ["Oaxaca", "Guerrero", "Chiapas", "Morelos"],
+    "answer": "Morelos"
+  },
+  {
+    "question": "El 'Palacio de Hierro' es una tienda departamental, pero también el nombre de un edificio metálico diseñado por Eiffel en la ciudad veracruzana de:",
+    "options": ["Córdoba", "Veracruz", "Orizaba", "Xalapa"],
+    "answer": "Orizaba"
+  },
+  {
+    "question": "El 'Renacimiento', un movimiento cultural clave, se originó en el siglo XIV en:",
+    "options": ["Francia", "España", "Inglaterra", "Italia"],
+    "answer": "Italia"
+  },
+  {
+    "question": "El 'apartheid' fue un sistema de segregación racial implementado legalmente en:",
+    "options": ["India", "Sudáfrica", "Estados Unidos", "Australia"],
+    "answer": "Sudáfrica"
+  },
+  {
+    "question": "¿Qué gas compone aproximadamente el 78% de la atmósfera terrestre?",
+    "options": ["Oxígeno", "Dióxido de carbono", "Argón", "Nitrógeno"],
+    "answer": "Nitrógeno"
+  },
+  {
+    "question": "¿Quién compuso 'Las cuatro estaciones', una de las obras más famosas del periodo Barroco?",
+    "options": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Antonio Vivaldi", "Ludwig van Beethoven"],
+    "answer": "Antonio Vivaldi"
+  },
+  {
+    "question": "La 'Reforma Protestante' fue un movimiento religioso iniciado en el siglo XVI por:",
+    "options": ["Juan Calvino", "Enrique VIII", "Martín Lutero", "Ulrico Zuinglio"],
+    "answer": "Martín Lutero"
+  },
+  {
+    "question": "Un 'año luz' es una unidad de medida utilizada en astronomía para expresar:",
+    "options": ["Tiempo", "Velocidad", "Distancia", "Luminosidad"],
+    "answer": "Distancia"
+  },
+  {
+    "question": "¿Cuál es el hueso más pequeño del cuerpo humano, ubicado en el oído medio?",
+    "options": ["Falange", "Yunque", "Martillo", "Estribo"],
+    "answer": "Estribo"
+  },
+  {
+    "question": "La 'doctrina Monroe', de 1823, se resume en la frase:",
+    "options": ["'América para los americanos'", "'La unión hace la fuerza'", "'El fin justifica los medios'", "'Paz, pan y tierra'"],
+    "answer": "'América para los americanos'"
+  },
+  {
+    "question": "La 'Acrópolis', que significa 'ciudad alta', es una famosa ciudadela ubicada en:",
+    "options": ["Roma", "Estambul", "Atenas", "El Cairo"],
+    "answer": "Atenas"
+  },
+  {
+    "question": "La 'Guerra Fría' fue un enfrentamiento ideológico, político y económico entre Estados Unidos y:",
+    "options": ["China", "La Unión Soviética", "Japón", "Alemania"],
+    "answer": "La Unión Soviética"
+  },
+  {
+    "question": "¿Qué significa 'ad hoc'?",
+    "options": ["Para esto", "Con honor", "Por el hombre", "Hacia las estrellas"],
+    "answer": "Para esto"
+  },
+  {
+    "question": "¿Qué es la 'taquicardia'?",
+    "options": ["Un ritmo cardíaco anormalmente lento", "Un ritmo cardíaco anormalmente rápido", "Presión arterial alta", "Falta de oxígeno en la sangre"],
+    "answer": "Un ritmo cardíaco anormalmente rápido"
+  },
+  {
+    "question": "¿Qué mide la 'escala de Mohs'?",
+    "options": ["La dureza de los minerales", "La intensidad de los vientos", "La acidez de una sustancia", "La densidad de un líquido"],
+    "answer": "La dureza de los minerales"
+  },
+  {
+    "question": "El 'Canal de Suez' conecta el Mar Mediterráneo con el...",
+    "options": ["Mar Negro", "Mar Rojo", "Mar Caspio", "Golfo Pérsico"],
+    "answer": "Mar Rojo"
+  },
+  {
+    "question": "¿Qué es un 'palíndromo'?",
+    "options": ["Una palabra que suena igual que otra pero se escribe diferente", "Una palabra o frase que se lee igual de izquierda a derecha que de derecha a izquierda", "Un error ortográfico común", "Una figura retórica que exagera la realidad"],
+    "answer": "Una palabra o frase que se lee igual de izquierda a derecha que de derecha a izquierda"
+  },
+  {
+    "question": "¿Qué cineasta mexicano dirigió la película 'El Laberinto del Fauno'?",
+    "options": ["Alfonso Cuarón", "Guillermo del Toro", "Alejandro G. Iñárritu", "Luis Estrada"],
+    "answer": "Guillermo del Toro"
+  },
+  {
+    "question": "¿Cuál es el principal componente del gas natural?",
+    "options": ["Butano", "Propano", "Etano", "Metano"],
+    "answer": "Metano"
+  },
+  {
+    "question": "La 'Doctrina del Destino Manifiesto' fue una ideología expansionista del siglo XIX de:",
+    "options": ["El Imperio Británico", "La Alemania Nazi", "Estados Unidos", "La Unión Soviética"],
+    "answer": "Estados Unidos"
+  },
+  {
+    "question": "¿Qué es la 'aurora boreal'?",
+    "options": ["Un fenómeno meteorológico de nubes de colores", "El choque de partículas cargadas del Sol con la magnetosfera terrestre", "Un tipo de eclipse solar", "El reflejo de la luz en los polos de hielo"],
+    "answer": "El choque de partículas cargadas del Sol con la magnetosfera terrestre"
+  },
+  {
+    "question": "¿En qué consiste la 'fisión nuclear'?",
+    "options": ["La unión de dos núcleos atómicos ligeros para formar uno más pesado", "La división de un núcleo atómico pesado en otros más ligeros", "La conversión de masa en energía pura", "La emisión de partículas alfa de un núcleo"],
+    "answer": "La división de un núcleo atómico pesado en otros más ligeros"
+  },
+  {
+    "question": "¿Cuál es la capital del estado de Michoacán?",
+    "options": ["Uruapan", "Pátzcuaro", "Morelia", "Zamora"],
+    "answer": "Morelia"
+  },
+  {
+    "question": "El 'Cilindro de Ciro' es considerado por algunos historiadores como la primera declaración de:",
+    "options": ["Guerra mundial", "Independencia nacional", "Derechos humanos", "Una república"],
+    "answer": "Derechos humanos"
+  },
+  {
+    "question": "¿Qué es la 'hematosis'?",
+    "options": ["El proceso de coagulación de la sangre", "El intercambio de gases (O₂ y CO₂) en los alvéolos pulmonares", "La producción de glóbulos blancos en la médula ósea", "Una enfermedad hereditaria de la sangre"],
+    "answer": "El intercambio de gases (O₂ y CO₂) en los alvéolos pulmonares"
+  },
+  {
+    "question": "El 'Big Ben' es el apodo de la gran campana del reloj situado en el Palacio de Westminster en:",
+    "options": ["París", "Dublín", "Edimburgo", "Londres"],
+    "answer": "Londres"
+  },
+  {
+    "question": "¿Quién es el autor de 'El Príncipe', un tratado de teoría política del Renacimiento?",
+    "options": ["Dante Alighieri", "Nicolás Maquiavelo", "Giovanni Boccaccio", "Petrarca"],
+    "answer": "Nicolás Maquiavelo"
+  },
+  {
+    "question": "¿Qué estudia la 'semiótica' o 'semiología'?",
+    "options": ["Las sociedades antiguas y sus costumbres", "Las religiones del mundo y sus dogmas", "Los signos, los símbolos y su interpretación", "La estructura interna de las oraciones"],
+    "answer": "Los signos, los símbolos y su interpretación"
+  },
+  {
+    "question": "La 'Gran Muralla China' fue construida y reconstruida durante siglos principalmente para:",
+    "options": ["Marcar una frontera comercial con la Ruta de la Seda", "Proteger al imperio chino de las invasiones de los nómadas del norte", "Ser un monumento funerario para el primer emperador", "Facilitar el transporte de mercancías entre provincias"],
+    "answer": "Proteger al imperio chino de las invasiones de los nómadas del norte"
+  },
+  {
+    "question": "La palabra 'álgebra' proviene del árabe 'al-jabr' que significa:",
+    "options": ["El estudio de los números", "El estudio de las formas geométricas", "La 'reintegración' o 'recomposición'", "La ciencia de la medición precisa"],
+    "answer": "La 'reintegración' o 'recomposición'"
+  },
+  {
+    "question": "¿Qué civilización mesopotámica inventó la escritura cuneiforme?",
+    "options": ["Egipcia", "Griega", "Sumeria", "China"],
+    "answer": "Sumeria"
+  },
+  {
+    "question": "El 'Coliseo Romano' fue un anfiteatro construido para albergar, entre otras cosas:",
+    "options": ["Carreras de cuadrigas", "Combates de gladiadores y espectáculos públicos", "Obras de teatro de Sófocles", "Sesiones del Senado Romano"],
+    "answer": "Combates de gladiadores y espectáculos públicos"
+  },
+  {
+    "question": "La 'Tercera Raíz' es un término que en México se refiere a la herencia cultural de origen:",
+    "options": ["Asiático", "Africano", "Europeo", "Árabe"],
+    "answer": "Africano"
+  },
+  {
+    "question": "La bomba atómica sobre Hiroshima fue lanzada por Estados Unidos en el año:",
+    "options": ["1943", "1944", "1945", "1946"],
+    "answer": "1945"
+  },
+  {
+    "question": "¿Qué es la 'amnistía'?",
+    "options": ["Una condena a cadena perpetua sin libertad condicional", "El perdón de cierto tipo de delitos, extinguiendo la responsabilidad penal", "Un aumento de la pena por reincidencia", "Un juicio rápido sin jurado"],
+    "answer": "El perdón de cierto tipo de delitos, extinguiendo la responsabilidad penal"
+  },
+  {
+    "question": "¿Cuál es el principal ingrediente de la bebida prehispánica 'pulque'?",
+    "options": ["La caña de azúcar fermentada", "El maíz fermentado", "El aguamiel fermentado del maguey", "La uva silvestre"],
+    "answer": "El aguamiel fermentado del maguey"
+  },
+  {
+    "question": "¿Qué estudia la 'paleontología'?",
+    "options": ["Los seres vivos del pasado a través del estudio de los fósiles", "Las escrituras y lenguas antiguas", "Las cuevas, cavernas y sus formaciones", "Los volcanes, terremotos y la tectónica de placas"],
+    "answer": "Los seres vivos del pasado a través del estudio de los fósiles"
+  },
+  {
+    "question": "El 'Guernica' es una famosa pintura de Pablo Picasso que denuncia:",
+    "options": ["Los horrores de la Primera Guerra Mundial", "El bombardeo de una ciudad vasca durante la Guerra Civil Española", "Las purgas estalinistas en la Unión Soviética", "La invasión nazi de Polonia"],
+    "answer": "El bombardeo de una ciudad vasca durante la Guerra Civil Española"
+  },
+  {
+    "question": "¿Qué es un 'catalizador' en una reacción química?",
+    "options": ["Una sustancia que se consume totalmente durante la reacción", "Una sustancia que detiene o inhibe la reacción", "Una sustancia que aumenta la velocidad de la reacción sin ser consumida", "El producto final que resulta de la reacción"],
+    "answer": "Una sustancia que aumenta la velocidad de la reacción sin ser consumida"
+  },
+  {
+    "question": "¿En qué país se encuentra el desierto de Atacama, el más árido del mundo?",
+    "options": ["Argentina", "Perú", "Bolivia", "Chile"],
+    "answer": "Chile"
+  },
+  {
+    "question": "La 'caída del Imperio Romano de Occidente' se considera tradicionalmente en el año:",
+    "options": ["330 d.C.", "410 d.C.", "476 d.C.", "1453 d.C."],
+    "answer": "476 d.C."
+  },
+  {
+    "question": "La 'Ilustración' fue un movimiento intelectual del siglo XVIII que enfatizaba:",
+    "options": ["La fe y la tradición como guías de la sociedad", "La razón, la ciencia y los derechos individuales", "El nacionalismo extremo y el militarismo", "El arte por el arte y el esteticismo"],
+    "answer": "La razón, la ciencia y los derechos individuales"
+  },
+  {
+    "question": "¿Qué significa la locución latina 'status quo'?",
+    "options": ["Un estado de guerra inminente", "Una ley recién aprobada", "El estado actual de las cosas", "Un acuerdo secreto entre naciones"],
+    "answer": "El estado actual de las cosas"
+  },
+  {
+    "question": "El Monte Everest, la montaña más alta del mundo, se encuentra en la cordillera de:",
+    "options": ["Los Alpes", "Los Andes", "El Himalaya", "Las Montañas Rocosas"],
+    "answer": "El Himalaya"
+  },
+  {
+    "question": "¿Quién escribió 'Frankenstein o el moderno Prometeo', una obra precursora de la ciencia ficción?",
+    "options": ["Jane Austen", "Mary Shelley", "Bram Stoker", "Edgar Allan Poe"],
+    "answer": "Mary Shelley"
+  },
+  {
+    "question": "¿Qué es la 'metamorfosis' en biología?",
+    "options": ["La reproducción asexual de un organismo", "La transformación profunda de un ser vivo desde una etapa juvenil a una adulta", "La adaptación de una especie a un nuevo medio ambiente", "El proceso de fosilización de un animal prehistórico"],
+    "answer": "La transformación profunda de un ser vivo desde una etapa juvenil a una adulta"
+  },
+  {
+    "question": "El 'Muro de Berlín', símbolo de la Guerra Fría, cayó en el año:",
+    "options": ["1985", "1989", "1991", "1993"],
+    "answer": "1989"
+  },
+  {
+    "question": "¿Cuál de los siguientes es un 'hidrocarburo', base de los combustibles fósiles?",
+    "options": ["Agua (H₂O)", "Sal de mesa (NaCl)", "Metano (CH₄)", "Dióxido de carbono (CO₂)"],
+    "answer": "Metano (CH₄)"
+  },
+  {
+    "question": "¿Qué pintor neerlandés es famoso por obras como 'La joven de la perla'?",
+    "options": ["Rembrandt van Rijn", "Vincent van Gogh", "Johannes Vermeer", "Pieter Brueghel el Viejo"],
+    "answer": "Johannes Vermeer"
+  },
+  {
+    "question": "La 'Partícula de Dios' es el apodo mediático del:",
+    "options": ["Quark", "Neutrino", "Fotón", "Bosón de Higgs"],
+    "answer": "Bosón de Higgs"
+  },
+  {
+    "question": "¿Qué dramaturgo inglés escribió 'Hamlet' y 'Romeo y Julieta'?",
+    "options": ["Christopher Marlowe", "Ben Jonson", "William Shakespeare", "John Milton"],
+    "answer": "William Shakespeare"
+  },
+  {
+    "question": "El 'efecto Doppler' explica el cambio en la frecuencia de una onda en relación a un observador. Un ejemplo común es el sonido de:",
+    "options": ["Un eco en una montaña", "Una guitarra eléctrica", "La sirena de una ambulancia que se acerca y se aleja", "Un trueno durante una tormenta"],
+    "answer": "La sirena de una ambulancia que se acerca y se aleja"
+  },
+  {
+    "question": "¿En qué ciudad se encuentra el museo del Louvre?",
+    "options": ["Londres", "Roma", "Madrid", "París"],
+    "answer": "París"
+  },
+  {
+    "question": "¿Qué es la 'tectónica de placas'?",
+    "options": ["La teoría que describe el movimiento de la litosfera terrestre", "El estudio de las rocas y minerales", "La predicción de erupciones volcánicas", "La clasificación de los diferentes tipos de nubes"],
+    "answer": "La teoría que describe el movimiento de la litosfera terrestre"
+  },
+  {
+    "question": "¿Cuál es la capital de Argentina?",
+    "options": ["Santiago", "Montevideo", "Buenos Aires", "Lima"],
+    "answer": "Buenos Aires"
+  },
+  {
+    "question": "La 'Odisea', un poema épico sobre el regreso de un héroe a casa, fue escrita por:",
+    "options": ["Virgilio", "Sófocles", "Homero", "Ovidio"],
+    "answer": "Homero"
+  },
+  {
+    "question": "¿Qué es la 'fusión nuclear', el proceso que alimenta a las estrellas?",
+    "options": ["La división de un núcleo pesado", "La unión de núcleos atómicos ligeros para formar uno más pesado", "La expulsión de electrones de un átomo", "La desintegración radiactiva"],
+    "answer": "La unión de núcleos atómicos ligeros para formar uno más pesado"
+  },
+  {
+    "question": "¿Qué presidente de EE.UU. fue asesinado en Dallas, Texas, en 1963?",
+    "options": ["Abraham Lincoln", "Franklin D. Roosevelt", "John F. Kennedy", "Richard Nixon"],
+    "answer": "John F. Kennedy"
+  },
+  {
+    "question": "En la mitología griega, ¿quién era el dios del mar?",
+    "options": ["Zeus", "Apolo", "Hades", "Poseidón"],
+    "answer": "Poseidón"
+  },
+  {
+    "question": "¿Cuál es la moneda oficial de Japón?",
+    "options": ["Yuan", "Won", "Yen", "Baht"],
+    "answer": "Yen"
+  },
+  {
+    "question": "El 'Proyecto Manhattan' fue el programa de investigación y desarrollo que produjo las primeras:",
+    "options": ["Computadoras personales", "Vacunas de ARN mensajero", "Armas nucleares", "Naves espaciales tripuladas"],
+    "answer": "Armas nucleares"
+  },
+  {
+    "question": "¿Qué estudia la 'criptografía'?",
+    "options": ["Las civilizaciones antiguas", "Las enfermedades infecciosas", "La escritura en código o en secreto", "Los cristales y sus estructuras"],
+    "answer": "La escritura en código o en secreto"
+  },
+  {
+    "question": "¿Qué es un 'tsunami'?",
+    "options": ["Un huracán de gran intensidad", "Una serie de olas gigantes causadas por un terremoto o una erupción volcánica submarina", "Una tormenta de arena en el desierto", "Un tornado que se forma sobre el agua"],
+    "answer": "Una serie de olas gigantes causadas por un terremoto o una erupción volcánica submarina"
+  },
+  {
+    "question": "La 'Ruta de la Seda' fue una red de rutas comerciales que conectaba a China con:",
+    "options": ["África", "América", "El Mediterráneo", "Australia"],
+    "answer": "El Mediterráneo"
+  },
+  {
+    "question": "¿Cuál es el río más largo del mundo?",
+    "options": ["Nilo", "Amazonas", "Yangtsé", "Misisipi"],
+    "answer": "Amazonas"
+  },
+  {
+    "question": "El 'ADN recombinante' es una tecnología clave en el campo de la:",
+    "options": ["Arqueología", "Ingeniería genética", "Arquitectura", "Lingüística"],
+    "answer": "Ingeniería genética"
+  },
+  {
+    "question": "¿Quién fue el líder de la Reforma en Sudáfrica que luchó contra el apartheid?",
+    "options": ["Martin Luther King Jr.", "Mahatma Gandhi", "Nelson Mandela", "Desmond Tutu"],
+    "answer": "Nelson Mandela"
+  },
+  {
+    "question": "¿Qué país regaló la Estatua de la Libertad a Estados Unidos?",
+    "options": ["Reino Unido", "España", "Francia", "Italia"],
+    "answer": "Francia"
+  },
+  {
+    "question": "¿Qué es la 'materia oscura' en cosmología?",
+    "options": ["El material del que están hechos los agujeros negros", "Una forma hipotética de materia que no interactúa con la luz", "El espacio vacío entre galaxias", "La ceniza de estrellas muertas"],
+    "answer": "Una forma hipotética de materia que no interactúa con la luz"
+  },
+  {
+    "question": "¿En qué ciudad italiana se encuentra 'El David' de Miguel Ángel?",
+    "options": ["Roma", "Venecia", "Florencia", "Milán"],
+    "answer": "Florencia"
+  },
+  {
+    "question": "La 'guerra de Vietnam' fue un conflicto prolongado que involucró a Vietnam del Norte y Vietnam del Sur, con una intervención masiva de:",
+    "options": ["La Unión Soviética", "China", "Francia", "Estados Unidos"],
+    "answer": "Estados Unidos"
+  },
+  {
+    "question": "¿Cuál de las siguientes NO es una de las cuatro bases nitrogenadas del ADN?",
+    "options": ["Adenina", "Guanina", "Citosina", "Uracilo"],
+    "answer": "Uracilo"
+  },
+  {
+    "question": "¿Qué es la 'sátira'?",
+    "options": ["Un género literario que utiliza el humor, la ironía o la exageración para criticar", "Un poema de amor", "Una tragedia griega", "Un cuento de hadas"],
+    "answer": "Un género literario que utiliza el humor, la ironía o la exageración para criticar"
+  },
+  {
+    "question": "El 'Machu Picchu' es una ciudadela inca ubicada en el actual:",
+    "options": ["Bolivia", "Ecuador", "Perú", "Colombia"],
+    "answer": "Perú"
+  },
+  {
+    "question": "¿Qué es el 'sistema binario', fundamental en la computación?",
+    "options": ["Un sistema numérico de base 10", "Un sistema numérico que solo utiliza los dígitos 0 y 1", "Un sistema de encriptación", "Un tipo de algoritmo de búsqueda"],
+    "answer": "Un sistema numérico que solo utiliza los dígitos 0 y 1"
+  },
+  {
+    "question": "El 'Día D' se refiere al desembarco de los Aliados en:",
+    "options": ["Japón", "Italia", "Normandía", "El norte de África"],
+    "answer": "Normandía"
+  },
+  {
+    "question": "¿Qué es un 'enzima'?",
+    "options": ["Un tipo de azúcar complejo", "Una proteína que cataliza reacciones bioquímicas", "Una hormona que regula el crecimiento", "Un componente de la pared celular"],
+    "answer": "Una proteína que cataliza reacciones bioquímicas"
+  },
+  {
+    "question": "¿Cuál es la capital de Brasil?",
+    "options": ["Río de Janeiro", "São Paulo", "Salvador", "Brasilia"],
+    "answer": "Brasilia"
+  },
+  {
+    "question": "¿Quién escribió 'Cien años de soledad'?",
+    "options": ["Mario Vargas Llosa", "Julio Cortázar", "Gabriel García Márquez", "Jorge Luis Borges"],
+    "answer": "Gabriel García Márquez"
+  },
+  {
+    "question": "¿Qué es la 'superconductividad'?",
+    "options": ["La capacidad de un material para conducir el calor perfectamente", "La ausencia de resistencia eléctrica en ciertos materiales a bajas temperaturas", "La máxima velocidad a la que puede viajar la electricidad", "Un tipo de aislamiento eléctrico"],
+    "answer": "La ausencia de resistencia eléctrica en ciertos materiales a bajas temperaturas"
+  },
+  {
+    "question": "El 'Imperio Otomano' tuvo su capital en la ciudad de:",
+    "options": ["Damasco", "El Cairo", "Bagdad", "Constantinopla (Estambul)"],
+    "answer": "Constantinopla (Estambul)"
+  },
+  {
+    "question": "¿Cuál es el principal propósito del 'Protocolo de Kioto'?",
+    "options": ["Prohibir las armas nucleares", "Reducir las emisiones de gases de efecto invernadero", "Regular el comercio internacional", "Proteger las especies en peligro de extinción"],
+    "answer": "Reducir las emisiones de gases de efecto invernadero"
+  },
+  {
+    "question": "¿Qué es un 'hacker de sombrero blanco' (white hat)?",
+    "options": ["Un cibercriminal que roba información", "Un experto en seguridad que busca vulnerabilidades para corregirlas", "Un activista que usa la piratería con fines políticos", "Un programador novato"],
+    "answer": "Un experto en seguridad que busca vulnerabilidades para corregirlas"
+  },
+  {
+    "question": "La 'Peste Negra' que asoló Europa en el siglo XIV fue una pandemia de:",
+    "options": ["Viruela", "Gripe", "Peste bubónica", "Cólera"],
+    "answer": "Peste bubónica"
+  },
+  {
+    "question": "¿Qué es la 'litografía'?",
+    "options": ["Una técnica de pintura al óleo", "Una técnica de impresión basada en la repulsión entre el agua y la grasa", "Un estilo de escritura poética", "El estudio de las rocas"],
+    "answer": "Una técnica de impresión basada en la repulsión entre el agua y la grasa"
+  },
+  {
+    "question": "¿Qué filósofo griego fue maestro de Platón?",
+    "options": ["Aristóteles", "Sócrates", "Pitágoras", "Heráclito"],
+    "answer": "Sócrates"
+  },
+  {
+    "question": "¿Qué es la 'geopolítica'?",
+    "options": ["El estudio de la geografía física de la Tierra", "La política de conservación del medio ambiente", "El estudio de los efectos de la geografía en la política y las relaciones internacionales", "La organización política de los gobiernos locales"],
+    "answer": "El estudio de los efectos de la geografía en la política y las relaciones internacionales"
+  },
+  {
+    "question": "El 'Sputnik 1', lanzado en 1957, fue el primer:",
+    "options": ["Ser humano en el espacio", "Satélite artificial de la Tierra", "Telescopio espacial", "Sonda en llegar a Marte"],
+    "answer": "Satélite artificial de la Tierra"
+  },
+  {
+    "question": "¿Qué es el 'gluten'?",
+    "options": ["Un tipo de azúcar presente en las frutas", "Un conjunto de proteínas presente en cereales como el trigo", "Una grasa saturada de origen animal", "Un carbohidrato complejo"],
+    "answer": "Un conjunto de proteínas presente en cereales como el trigo"
+  },
+  {
+    "question": "¿Qué es el 'solsticio' de invierno?",
+    "options": ["El día con la misma duración de luz y oscuridad", "El día más largo del año", "El día más corto del año", "El punto en que la Luna está más cerca de la Tierra"],
+    "answer": "El día más corto del año"
+  },
+  {
+    "question": "El 'código Hammurabi' es una de las primeras y más completas colecciones de:",
+    "options": ["Poemas épicos", "Leyes escritas", "Textos religiosos", "Registros astronómicos"],
+    "answer": "Leyes escritas"
+  },
+  {
+    "question": "¿Qué mide un 'espectrómetro de masas'?",
+    "options": ["La masa corporal de un individuo", "La relación masa-carga de las partículas", "La densidad de los objetos", "El espectro de colores de la luz"],
+    "answer": "La relación masa-carga de las partículas"
+  },
+  {
+    "question": "¿Cuál es la capital de Australia?",
+    "options": ["Sídney", "Melbourne", "Perth", "Canberra"],
+    "answer": "Canberra"
+  },
+  {
+    "question": "¿Qué es la 'alquimia'?",
+    "options": ["Una antigua práctica protocientífica que buscaba transmutar metales en oro y encontrar el elixir de la vida", "El estudio de las estrellas y sus movimientos", "Un estilo de arquitectura medieval", "Una rama de las matemáticas"],
+    "answer": "Una antigua práctica protocientífica que buscaba transmutar metales en oro y encontrar el elixir de la vida"
+  },
+  {
+    "question": "La 'Guerra de las Malvinas' fue un conflicto entre Argentina y:",
+    "options": ["Chile", "Brasil", "Estados Unidos", "El Reino Unido"],
+    "answer": "El Reino Unido"
+  },
+  {
+    "question": "¿Qué es un 'préstamo léxico' o 'extranjerismo'?",
+    "options": ["Un error gramatical", "Una palabra de un idioma que es tomada por otro", "Una figura retórica", "Un sinónimo poco común"],
+    "answer": "Una palabra de un idioma que es tomada por otro"
+  },
+  {
+    "question": "¿Quién fue el primer ser humano en viajar al espacio exterior?",
+    "options": ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "John Glenn"],
+    "answer": "Yuri Gagarin"
+  },
+  {
+    "question": "¿Qué es la 'inteligencia artificial' (IA)?",
+    "options": ["La inteligencia de los animales", "La simulación de procesos de inteligencia humana por parte de máquinas", "Un tipo de memoria de computadora", "Una red de comunicación global"],
+    "answer": "La simulación de procesos de inteligencia humana por parte de máquinas"
+  },
+  {
+    "question": "El 'Taj Mahal' es un famoso mausoleo ubicado en la ciudad de Agra, en:",
+    "options": ["Pakistán", "Irán", "India", "Bangladesh"],
+    "answer": "India"
+  },
+  {
+    "question": "¿Qué es la 'placenta' en los mamíferos?",
+    "options": ["El saco que contiene el líquido amniótico", "Un órgano que conecta al embrión con la pared uterina para permitir el intercambio de nutrientes y desechos", "El cordón umbilical", "La primera célula de un nuevo ser vivo"],
+    "answer": "Un órgano que conecta al embrión con la pared uterina para permitir el intercambio de nutrientes y desechos"
+  },
+  {
+    "question": "El 'Estado de bienestar' es un concepto político-económico donde el Estado asume la responsabilidad de garantizar:",
+    "options": ["La seguridad nacional exclusivamente", "El libre mercado sin regulaciones", "Ciertos derechos básicos como la salud, educación y seguridad social", "La expansión territorial"],
+    "answer": "Ciertos derechos básicos como la salud, educación y seguridad social"
+  },
+  {
+    "question": "¿Qué es la 'vasectomía'?",
+    "options": ["Un método anticonceptivo femenino permanente", "Un procedimiento quirúrgico que sirve como método anticonceptivo masculino", "La extirpación del útero", "Un tratamiento para la infertilidad"],
+    "answer": "Un procedimiento quirúrgico que sirve como método anticonceptivo masculino"
+  },
+  {
+    "question": "¿En qué ciudad se encuentra la sede principal de la Organización de las Naciones Unidas (ONU)?",
+    "options": ["Ginebra", "París", "Londres", "Nueva York"],
+    "answer": "Nueva York"
+  },
+  {
+    "question": "¿Quién es considerado el 'padre del psicoanálisis'?",
+    "options": ["Carl Jung", "Jacques Lacan", "Sigmund Freud", "Alfred Adler"],
+    "answer": "Sigmund Freud"
+  },
+  {
+    "question": "El 'Glaciar Perito Moreno' es una famosa atracción turística en:",
+    "options": ["La Patagonia chilena", "La Patagonia argentina", "Los Alpes suizos", "La Antártida"],
+    "answer": "La Patagonia argentina"
+  },
+  {
+    "question": "¿Qué es el 'Índice de Desarrollo Humano' (IDH)?",
+    "options": ["Una medida del crecimiento económico de un país", "Un indicador del desarrollo humano de un país basado en la esperanza de vida, la educación y el ingreso per cápita", "Un ranking de los países más felices del mundo", "Una medida de la desigualdad social"],
+    "answer": "Un indicador del desarrollo humano de un país basado en la esperanza de vida, la educación y el ingreso per cápita"
+  },
+  {
+    "question": "El 'Muro de los Lamentos' es un lugar sagrado del judaísmo ubicado en:",
+    "options": ["El Cairo", "Estambul", "Jerusalén", "Roma"],
+    "answer": "Jerusalén"
+  },
+  {
+    "question": "¿Qué es la 'bioética'?",
+    "options": ["El estudio de la vida en otros planetas", "La rama de la ética que se dedica a proveer los principios para la conducta correcta respecto a la vida humana y no humana", "La clasificación de los seres vivos", "La creación de organismos artificiales"],
+    "answer": "La rama de la ética que se dedica a proveer los principios para la conducta correcta respecto a la vida humana y no humana"
+  },
+  {
+    "question": "¿Cuál es la capital de Rusia?",
+    "options": ["San Petersburgo", "Kiev", "Moscú", "Vladivostok"],
+    "answer": "Moscú"
+  },
+  {
+    "question": "¿Qué es la 'lógica proposicional'?",
+    "options": ["El estudio de la verdad o falsedad de las proposiciones y cómo se conectan", "El arte de la persuasión y el debate", "La gramática de un lenguaje", "Una teoría sobre la evolución del lenguaje"],
+    "answer": "El estudio de la verdad o falsedad de las proposiciones y cómo se conectan"
+  },
+  {
+    "question": "La 'Revolución Industrial' comenzó en el siglo XVIII en:",
+    "options": ["Estados Unidos", "Francia", "Alemania", "Gran Bretaña"],
+    "answer": "Gran Bretaña"
+  },
+  {
+    "question": "¿Qué es la 'autofagia' a nivel celular?",
+    "options": ["La muerte celular programada", "El proceso por el cual la célula 'se come a sí misma' para reciclar componentes", "La división celular descontrolada (cáncer)", "La especialización de una célula en una función"],
+    "answer": "El proceso por el cual la célula 'se come a sí misma' para reciclar componentes"
+  },
+  {
+    "question": "¿Qué son los 'créditos de carbono'?",
+    "options": ["Un tipo de impuesto a la gasolina", "Un permiso que permite al titular emitir una tonelada de dióxido de carbono", "Un subsidio para comprar autos eléctricos", "Un bono del gobierno para empresas ecológicas"],
+    "answer": "Un permiso que permite al titular emitir una tonelada de dióxido de carbono"
+  },
+  {
+    "question": "¿Quién dirigió la película 'Pulp Fiction' (Tiempos Violentos)?",
+    "options": ["Martin Scorsese", "Steven Spielberg", "Francis Ford Coppola", "Quentin Tarantino"],
+    "answer": "Quentin Tarantino"
+  },
+  {
+    "question": "¿Qué es la 'NASA'?",
+    "options": ["La agencia espacial rusa", "La Administración Nacional de Aeronáutica y el Espacio de EE.UU.", "La Agencia Espacial Europea", "Una empresa privada de cohetes"],
+    "answer": "La Administración Nacional de Aeronáutica y el Espacio de EE.UU."
+  },
+  {
+    "question": "El 'Ácido Láctico' se produce en los músculos durante:",
+    "options": ["El reposo absoluto", "El ejercicio anaeróbico intenso", "La digestión de proteínas", "La exposición al sol"],
+    "answer": "El ejercicio anaeróbico intenso"
+  },
+  {
+    "question": "¿Qué es un 'algoritmo'?",
+    "options": ["Un lenguaje de programación", "Un conjunto de instrucciones o reglas definidas para realizar una tarea o resolver un problema", "Un error en un programa de computadora", "Un tipo de hardware"],
+    "answer": "Un conjunto de instrucciones o reglas definidas para realizar una tarea o resolver un problema"
+  },
+  {
+    "question": "El 'Kilimanjaro' es la montaña más alta de:",
+    "options": ["Europa", "Asia", "África", "Sudamérica"],
+    "answer": "África"
+  },
+  {
+    "question": "¿Qué es el 'Sintoísmo'?",
+    "options": ["La religión tradicional de China", "La religión étnica de Japón", "Una filosofía de la India", "Una secta del budismo"],
+    "answer": "La religión étnica de Japón"
+  },
+  {
+    "question": "El 'CERN' (Organización Europea para la Investigación Nuclear) es famoso por albergar:",
+    "options": ["El telescopio espacial Hubble", "La Estación Espacial Internacional", "El Gran Colisionador de Hadrones", "El primer reactor nuclear"],
+    "answer": "El Gran Colisionador de Hadrones"
+  },
+  {
+    "question": "¿Qué es la 'empatía'?",
+    "options": ["La capacidad de sentir lástima por alguien", "La capacidad de comprender y compartir los sentimientos de otra persona", "Una emoción de alegría intensa", "La indiferencia hacia los problemas de los demás"],
+    "answer": "La capacidad de comprender y compartir los sentimientos de otra persona"
+  },
+  {
+    "question": "¿Qué es el 'Brexit'?",
+    "options": ["La entrada del Reino Unido a la Unión Europea", "La salida del Reino Unido de la Unión Europea", "Un acuerdo comercial entre el Reino Unido y EE.UU.", "El cambio de la monarquía británica"],
+    "answer": "La salida del Reino Unido de la Unión Europea"
+  },
+  {
+    "question": "¿Qué es la 'memoria RAM' en una computadora?",
+    "options": ["El almacenamiento permanente de datos", "La memoria de acceso aleatorio, utilizada para el trabajo a corto plazo", "La tarjeta de video", "El procesador central"],
+    "answer": "La memoria de acceso aleatorio, utilizada para el trabajo a corto plazo"
+  },
+  {
+    "question": "La 'Batalla de Stalingrado' fue un punto de inflexión crucial en el frente oriental de la:",
+    "options": ["Primera Guerra Mundial", "Guerra Civil Rusa", "Segunda Guerra Mundial", "Guerra de Corea"],
+    "answer": "Segunda Guerra Mundial"
+  },
+  {
+    "question": "¿Qué es la 'gentrificación'?",
+    "options": ["El envejecimiento de la población de una ciudad", "Un proceso de renovación urbana que desplaza a sus habitantes de menores ingresos", "La expansión de las zonas rurales", "Un tipo de gobierno municipal"],
+    "answer": "Un proceso de renovación urbana que desplaza a sus habitantes de menores ingresos"
+  },
+  {
+    "question": "¿Cuál es la capital de Egipto?",
+    "options": ["Alejandría", "Luxor", "El Cairo", "Giza"],
+    "answer": "El Cairo"
+  },
+  {
+    "question": "¿Qué es la 'procrastinación'?",
+    "options": ["La acción de posponer actividades o situaciones que deben atenderse", "La capacidad de hacer varias tareas a la vez", "Un método de estudio eficiente", "Un trastorno del sueño"],
+    "answer": "La acción de posponer actividades o situaciones que deben atenderse"
+  },
+  {
+    "question": "El 'Tratado de Versalles' puso fin oficialmente a la:",
+    "options": ["Guerra Franco-Prusiana", "Primera Guerra Mundial", "Segunda Guerra Mundial", "Guerra de Vietnam"],
+    "answer": "Primera Guerra Mundial"
+  },
+  {
+    "question": "¿Qué es el 'ARN mensajero' (ARNm)?",
+    "options": ["Una molécula que transporta el código genético desde el ADN en el núcleo hasta el ribosoma", "El principal componente de los ribosomas", "Una enzima que corta el ADN", "Un tipo de anticuerpo"],
+    "answer": "Una molécula que transporta el código genético desde el ADN en el núcleo hasta el ribosoma"
+  },
+  {
+    "question": "¿En qué país se originó el Renacimiento?",
+    "options": ["Francia", "España", "Inglaterra", "Italia"],
+    "answer": "Italia"
+  },
+  {
+    "question": "¿Qué es el 'holocausto'?",
+    "options": ["El genocidio sistemático de aproximadamente seis millones de judíos europeos por parte de la Alemania nazi", "Una batalla de la Primera Guerra Mundial", "La hambruna en la Unión Soviética", "La guerra civil en España"],
+    "answer": "El genocidio sistemático de aproximadamente seis millones de judíos europeos por parte de la Alemania nazi"
+  },
+  {
+    "question": "¿Qué es un 'dilema ético'?",
+    "options": ["Un problema con una solución matemática clara", "Una situación en la que una persona debe elegir entre dos o más acciones moralmente conflictivas", "Un error en un argumento lógico", "Una ley injusta"],
+    "answer": "Una situación en la que una persona debe elegir entre dos o más acciones moralmente conflictivas"
+  },
+  {
+    "question": "¿Qué es un 'NFT' (Token No Fungible)?",
+    "options": ["Un tipo de criptomoneda", "Un activo digital único que representa la propiedad de un artículo, registrado en una blockchain", "Un nuevo protocolo de internet", "Un software de edición de imágenes"],
+    "answer": "Un activo digital único que representa la propiedad de un artículo, registrado en una blockchain"
+  },
+  {
+    "question": "¿Qué es el 'Índice de Gini'?",
+    "options": ["Una medida de la biodiversidad de un ecosistema", "Una medida de la desigualdad de ingresos o riqueza dentro de una población", "Un indicador de la calidad del aire", "Un ranking de la libertad de prensa"],
+    "answer": "Una medida de la desigualdad de ingresos o riqueza dentro de una población"
+  },
+  {
+    "question": "La 'caída de Constantinopla' en 1453 marcó el fin del Imperio:",
+    "options": ["Romano de Occidente", "Bizantino (Romano de Oriente)", "Otomano", "Persa"],
+    "answer": "Bizantino (Romano de Oriente)"
+  }
+]

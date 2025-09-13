@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rival Más Débil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="game-container">
+    <div id="setup-screen">
+        <h1>Configuración del Juego</h1>
+        <div class="form-group">
+            <label for="player-count">Número de Jugadores:</label>
+            <select id="player-count">
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+            </select>
+        </div>
+        <div id="player-names-container"></div>
+        <button id="start-game-button" class="action-button" disabled>Cargando Preguntas...</button>
+    </div>
+
+    <div id="game-area" class="hidden">
+        <div id="header">
+            <div id="round">Ronda 1</div>
+            <div id="timer">2:00</div>
+        </div>
+        <div id="player-info">
+            <div id="current-player-turn"></div>
+        </div>
+        <div id="money-chain">
+            <p>Cadena: <span id="current-chain">0</span>€</p>
+        </div>
+        <div id="banked-money">Banco: <span id="total-banked">0</span>€</div>
+        <div id="question-container">
+            <p id="question-text"></p>
+        </div>
+        <div id="options-container"></div>
+        <button id="bank-button" class="action-button">BANCO</button>
+    </div>
+
+    <div id="voting-screen" class="hidden">
+        <h2 id="voting-title">Hora de Votar</h2>
+        <p id="voting-instructions"></p>
+        <div id="voting-options"></div>
+    </div>
+
+    <div id="intermission-screen" class="hidden">
+        <h2>Ronda Terminada</h2>
+        <p id="elimination-message"></p>
+        <button id="next-round-button" class="action-button">Iniciar Siguiente Ronda</button>
+    </div>
+
+    <div id="result-screen" class="hidden">
+        <h2 id="result-title"></h2>
+        <p id="result-message"></p>
+        <button id="restart-button" class="action-button">Jugar de Nuevo</button>
+    </div>
+</div>
+
+<script src="ui.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
